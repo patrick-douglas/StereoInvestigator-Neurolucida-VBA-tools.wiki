@@ -55,7 +55,7 @@ From sheet **Segment-Dendrites**
 #### 3.6 Column H: `Average  Base Diameter(µm)`:
 From sheet **Segment-Dendrites** 
 
-    ==AVERAGE(L:L)
+    =AVERAGE(L:L)
 #### 3.7 Column I: `Total N° of segments`:
 From sheet **Tree Totals-Dendrite** 
 
