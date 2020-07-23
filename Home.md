@@ -12,4 +12,5 @@ For security reasons you need allow access to macro code before run the macro, a
 
 ![!](https://github.com/patrick-douglas/SIandNL_Macros/blob/master/Wiki/Allow-Macro.jpg)
 
-# [Go to Stereo investigator VBA manual](https://github.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/wiki/Stereo-Investigator-Tools)
+# [Go to StereoInvestigator VBA manual](https://github.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/wiki/Stereo-Investigator-Tools)
+# [Go to Neurolucida VBA manual](https://github.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/wiki/Neurolucida-Tools)
