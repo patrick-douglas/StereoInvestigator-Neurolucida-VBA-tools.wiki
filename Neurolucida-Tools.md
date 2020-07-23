@@ -116,4 +116,4 @@ From sheet **Vertex-Dendrite**
 
     =SUM(E:E)
 ### 4. Video Tutorial:
-[![Watch the video](https://github.com/patrick-douglas/SIandNL_Macros/blob/master/Wiki/Video-Thumb2.png)](https://youtu.be/AUMm7R53Eds)
+[![Watch the video]([https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/Wiki/neurolucida-vide-tutorial-thumb.png](https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/Wiki/neurolucida-vide-tutorial-thumb.png))](https://youtu.be/Bp3GPrQsEuI)
