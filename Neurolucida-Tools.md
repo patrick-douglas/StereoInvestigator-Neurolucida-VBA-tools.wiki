@@ -2,7 +2,7 @@
 #### 1 - Create a summary table from [3-D recontructions](https://www.mbfbioscience.com/help/si11/Content/SI_SPECIFIC/Probes/Optical_Fractionator.htm) from [Neurolucida](https://www.mbfbioscience.com/neurolucida)
 First we need to download the `.xlsm` file called [Neurolucida-Summary-Table.xlsm](https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/NL/Neurolucida-Summary-Table.xlsm) from the git-hub page, after download open the file in the Microsoft Excel (2016/2019 is preferred).
 ### WARNING:
-IS VERY IMPORTANTE **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO WILL NOT WORK!
+IT IS VERY IMPORTANTE **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO WILL NOT WORK!
 
 ## Running the code 
 ### 1. Where the results will be placed?
@@ -21,7 +21,7 @@ After click **Run** a new window will opened and you need select which raw data 
 
 After click in **Open** you will see the **Excel window blinking** don't worry everything is fine, the code are Running. Depending on your data set the process may take a very long time, be patient. 
 ### WARNING:
-IS VERY IMPORTANTE **DON'T USE THE COMPUTER WHILE THE MACRO IS RUNNING, OTHERWISE IT MAY FAIL**!
+IT IS VERY IMPORTANTE **DON'T USE THE COMPUTER WHILE THE MACRO IS RUNNING, OTHERWISE IT MAY FAIL**!
 
 #### When finished the results will be displayed as bellow:
 
