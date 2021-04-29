@@ -1,7 +1,7 @@
 #### 1 - Create a summary table from [Optical fractiotator probe](https://www.mbfbioscience.com/help/si11/Content/SI_SPECIFIC/Probes/Optical_Fractionator.htm) from [StereoInvestigator](https://www.mbfbioscience.com/stereo-investigator)
 First we need to download the `.xlsm` file called [Stereology-Summary-Table.xlsm](https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/SI/Stereology-Summary-Table.xlsm) from the git-hub page, after download open the file in the Microsoft Excel (2016/2019 is preferred).
 ### WARNING:
-IS VERY IMPORTANTE **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO WILL NOT WORK!
+IT IS VERY IMPORTANTE **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO WILL NOT WORK!
 
 ## Running the code 
 ### 1. Where the results will be placed?
