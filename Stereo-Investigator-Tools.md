@@ -5,7 +5,7 @@ IS VERY IMPORTANTE **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO 
 
 ## Running the code 
 ### 1. Where the results will be placed?
-Every time  you run the macro remember that the results will be placed below the selected cell and will  be placed in the left to right sense, so before start the code place the cursor in the cell **A1** to get the results in cell **A2**:
+Every time  you run the macro remember that the results will be placed below the selected cell and in the left to right sense, so before start the code place the cursor in the cell **A1** to get the results in cell **A2**:
 
 ![!](https://github.com/patrick-douglas/SIandNL_Macros/blob/master/Wiki/parameter-opctical-fractionator.jpg)
 
@@ -18,7 +18,7 @@ After click **Run** a new window will opened and you need select which raw data 
 
 ![example-selecting-files](https://github.com/patrick-douglas/SIandNL_Macros/blob/master/Wiki/Secting-files-Example.PNG)
 
-After click in **Open** you will see the **Excel window blinking** don't worry everything is fine, the code are Running. Depending on your data set the process may take a very long time, be patient. 
+After click in **Open** you will see the **Excel window blinking** don't worry everything is fine, the code is running. Depending on your data set the process may take a very long time, be patient. 
 ### WARNING:
 IS VERY IMPORTANTE **DON'T USE THE COMPUTER WHILE THE MACRO IS RUNNING, OTHERWISE IT MAY FAIL**!
 
