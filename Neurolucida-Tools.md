@@ -19,7 +19,7 @@ After click **Run** a new window will opened and you need select which raw data 
 
 ![example-selecting-files](https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/Wiki/Secting-files-Example-neurolucida.PNG)
 
-After click in **Open** you will see the **Excel window blinking** don't worry everything is fine, the code are Running. Depending on your data set the process may take a very long time, be patient. 
+After click in **Open** you will see the **Excel window blinking** don't worry everything is fine, the code is running. Depending on your data set the process may take a very long time, be patient. 
 ### WARNING:
 IT IS VERY IMPORTANTE **DON'T USE THE COMPUTER WHILE THE MACRO IS RUNNING, OTHERWISE IT MAY FAIL**!
 
