@@ -4,6 +4,10 @@ First we need to download the `.xlsm` file called [Neurolucida-Summary-Table.xls
 ### WARNING:
 IT IS VERY IMPORTANTE **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO WILL NOT WORK!
 
+### WARNING 2:
+To run this code you need to create the worksheets using Neurolucida 11.03, IT WILL NOT WORK IN NEWEST VERSION OF NEUROLUCIDA
+
+
 ## Running the code 
 ### 1. Where the results will be placed?
 Every time  you run the macro remember that the results will be placed below the selected cell and will  be placed in the left to right sense, so before start the code place the cursor in the cell **A1** to get the results in cell **A2**:
