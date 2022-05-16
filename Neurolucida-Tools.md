@@ -2,15 +2,17 @@
 #### 1 - Create a summary table from [3-D recontructions](https://www.mbfbioscience.com/help/si11/Content/SI_SPECIFIC/Probes/Optical_Fractionator.htm) from [Neurolucida](https://www.mbfbioscience.com/neurolucida)
 First we need to download the `.xlsm` file called [Neurolucida-Summary-Table.xlsm](https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/NL/Neurolucida-Summary-Table.xlsm) from the git-hub page, after download open the file in the Microsoft Excel (2016/2019 is preferred).
 ### WARNING:
-IT IS VERY IMPORTANTE **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO WILL NOT WORK!
+IT IS VERY IMPORTANT **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACRO WILL NOT WORK!
 
 ### WARNING 2:
 To run this code you need to create the worksheets using Neurolucida 11.03, IT WILL NOT WORK IN NEWEST VERSION OF NEUROLUCIDA
 
+### WARNING 3:
+Don't forget to remove any 2D cell bodies from all cells in the .dat file, differences inn the 3D position of cell bodies and dendrites may cause bug and produces values of zero in Convex Hull Volume
 
 ## Running the code 
 ### 1. Where the results will be placed?
-Every time  you run the macro remember that the results will be placed below the selected cell and will  be placed in the left to right sense, so before start the code place the cursor in the cell **A1** to get the results in cell **A2**:
+Every time  you run the macro, remember that the results will be placed below the selected cell and will  be placed in the left to right sense, so before start the code place the cursor in the cell **A1** to get the results in cell **A2**:
 
 ![!](https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/Wiki/neurolucida-cellA1-example.png)
 
