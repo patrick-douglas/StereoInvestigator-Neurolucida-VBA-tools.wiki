@@ -8,7 +8,9 @@ IT IS VERY IMPORTANT **NEVER RENAME THE `.XLSM` FILES**, IF YOU DO THIS THE MACR
 To run this code you need to create the worksheets using Neurolucida 11.03, IT WILL NOT WORK IN NEWEST VERSION OF NEUROLUCIDA
 
 ### WARNING 3:
-Don't forget to remove any 2D cell bodies from all cells in the .dat file, differences inn the 3D position of cell bodies and dendrites may cause bug and produces values of zero in Convex Hull Volume
+Don't forget to remove any 2D cell bodies from all cells in the .dat file, differences inn the 3D position of cell bodies and dendrites may cause bug and produces values of zero in Convex Hull Volume]
+### WARNING 4:
+There are big differences between Neurolucida (NL) old and new versions, if you extract files using NL Explorer 11 or 2017-21 you should use the appropriate version, which you can find here in this repository, please take a look into [folders accordantly your NL version](https://github.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/tree/master/NL)
 
 ## Running the code 
 ### 1. Where the results will be placed?
