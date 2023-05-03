@@ -36,23 +36,23 @@ IT IS VERY IMPORTANTE **DON'T USE THE COMPUTER WHILE THE MACRO IS RUNNING, OTHER
 ![example-result](https://raw.githubusercontent.com/patrick-douglas/StereoInvestigator-Neurolucida-VBA-tools/master/Wiki/Results-example-neurolucida.PNG)
 >IMPORTANT: Don't use you computer while the macro is running this may cause errors in the process.
 ### 3. What each result really is? 
-#### 3.1 Column D: `Total Length(µm)`:
+#### 3.1 Column B: `Total Length(µm)`:
 From sheet **Segment-Dendrites** 
 				  
     =SUM(D:D)
-#### 3.2 Column D: `Average Segment Length(µm)`:
+#### 3.2 Column C: `Average Segment Length(µm)`:
 From sheet **Segment-Dendrites** 
 
     =AVERAGE(D:D)
-#### 3.3 Column E: `Average Tortuosity(µm)`:
+#### 3.3 Column D: `Average Tortuosity(µm)`:
 From sheet **Segment-Dendrites** 
 
     =AVERAGE(E:E)
-#### 3.3 Column F: `Average  Surface Area(µm²)`:
+#### 3.3 Column E: `Average  Surface Area(µm²)`:
 From sheet **Segment-Dendrites** 
 
     =AVERAGE(F:F)
-#### 3.4 Column G: `Total Branch Volume(µm³)`:
+#### 3.4 Column F: `Total Branch Volume(µm³)`:
 From sheet **Segment-Dendrites** 
 
     =SUM(G:G)
